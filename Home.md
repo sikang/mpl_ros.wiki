@@ -6,6 +6,6 @@ This repo provides a full pipeline of planning with ROS using [`motion_primitive
 
 In `mpl_ros` package, we add the interface between `motion_primitive_library` and ROS. The important objects include:
 - `VoxelMap.msg`: ROS msg that represents a voxel grid map
-- 'Trajectory.msg': ROS msg that represents a polynomial trajectory 
-- 'Trajectories.msg': ROS msg that represents a group of trajectories
+- `Trajectory.msg`: ROS msg that represents a polynomial trajectory 
+- `Trajectories.msg`: ROS msg that represents a group of trajectories
 The corresponding Rviz plugins will be compiled and added to user's current workspace. 
