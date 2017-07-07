@@ -41,7 +41,7 @@ $ cd ./test_node/launch/map_generator
 $ roslaunch mesh_to_map.launch
 $ rosbag record /voxel_map
 ```
-You can rename the recored bag into the `model_name.bag` and import it later. The params relevant to map confif requires manually tunning beforehand for individual environment. Note that only the STL file is available for conversion at this time. If a point cloud exists, the user can skip the step from STL to Cloud and only use the part from Cloud to VoxelMap directly.
+You can rename the recored bag into the `model_name.bag` and import it later. The params relevant to map configuration requires manually tunning beforehand for individual environment. Note that only the STL file is available for conversion at this time. If a point cloud exists, the user can skip the step from STL to Cloud and only use the part from Cloud to VoxelMap directly.
 
 
 
