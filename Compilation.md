@@ -1,0 +1,1 @@
+Except motion_primitive_library, other packages require catkin_simple to finish compilation. Please add catkin_simple in your catkin workspace and compile.
