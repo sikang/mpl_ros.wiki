@@ -28,4 +28,11 @@ goal pos: [6.400000, 16.600000, 0.000000], vel: [0.000000, 0.000000, 0.000000], 
 The planned trajectory and voxel map are visualized in Rviz as:
 
 <img src="https://github.com/sikang/mpl_ros/blob/master/test_node/samples/sample1.png" width="256"><img src="https://github.com/sikang/mpl_ros/blob/master/test_node/samples/sample2.png" width="256">
+Simple | Levine | Skir | Office
+:----- | :----- | :--- | :-----
+<img src="https://github.com/sikang/mpl_ros/blob/master/test_node/maps/simple.png" width="128"> |<img src="https://github.com/sikang/mpl_ros/blob/master/test_node/maps/levine/levine.png" width="128"> |<img src="https://github.com/sikang/mpl_ros/blob/master/test_node/maps/skir/skir.png" width="128"> |<img src="https://github.com/sikang/mpl_ros/blob/master/test_node/maps/office/office.png" width="128">
+
+User can form their own maps using the `mapping_utils`, a launch file example is provided in `./test_node/launch/map_generator` for converting a STL file into voxel map.
+
+
 
