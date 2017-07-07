@@ -4,6 +4,7 @@ $ cd ./test_node/launch/test_primitive_map
 $ roslaunch rviz.launch
 $ roslaunch test.launch
 ```
+There are several params in `test.launch` to play with in order to test in different scenario. In the same folder, there are two template as `test.launch.simple` and `test.launch.skir` for reference. 
 
 You should be able to see some messages as:
 ```sh
