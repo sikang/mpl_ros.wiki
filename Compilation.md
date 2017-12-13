@@ -1,7 +1,6 @@
 Prerequisite:
   - `ROS`(Indigo+)
   - [`catkin_simple`](https://github.com/catkin/catkin_simple)
-  - `QT`(4+)
 
 Using Catkin:
 ```sh
@@ -16,7 +15,7 @@ $ cd ~/catkin_ws & catkin build
 ```
 
 
-Except `motion_primitive_library`, other packages require catkin_simple to finish compilation. Please add [`catkin_simple`](https://github.com/catkin/catkin_simple) in your catkin workspace before compiling.
+Except `motion_primitive_library`, other packages require catkin\_simple to finish compilation. Please add [`catkin_simple`](https://github.com/catkin/catkin_simple) in your catkin workspace before compiling.
 
 A recommended structure can be:
 ```sh
