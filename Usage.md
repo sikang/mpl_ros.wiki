@@ -1,6 +1,6 @@
 Simple test using the built-in data can be applied through following commands:
 ```sh
-$ cd ./test_node/launch/test_primitive_map
+$ cd ./mpl_test_node/launch/test_primitive_map
 $ roslaunch rviz.launch
 $ roslaunch test.launch
 ```
@@ -27,17 +27,17 @@ goal pos: [6.400000, 16.600000, 0.000000], vel: [0.000000, 0.000000, 0.000000], 
 
 The planned trajectory and voxel map are visualized in Rviz as:
 
-<img src="https://github.com/sikang/mpl_ros/blob/master/test_node/samples/sample1.png" width="256"><img src="https://github.com/sikang/mpl_ros/blob/master/test_node/samples/sample2.png" width="256">
+<img src="https://github.com/sikang/mpl_ros/blob/master/mpl_test_node/samples/sample1.png" width="256"><img src="https://github.com/sikang/mpl_ros/blob/master/mpl_test_node/samples/sample2.png" width="256">
 
 The built-in maps are listed as below:
 
 Simple | Levine | Skir | Office
 :----- | :----- | :--- | :-----
-<img src="https://github.com/sikang/mpl_ros/blob/master/test_node/maps/simple/simple.png" width="128"> |<img src="https://github.com/sikang/mpl_ros/blob/master/test_node/maps/levine/levine.png" width="128"> |<img src="https://github.com/sikang/mpl_ros/blob/master/test_node/maps/skir/skir.png" width="128"> |<img src="https://github.com/sikang/mpl_ros/blob/master/test_node/maps/office/office.png" width="128">
+<img src="https://github.com/sikang/mpl_ros/blob/master/mpl_test_node/maps/simple/simple.png" width="128"> |<img src="https://github.com/sikang/mpl_ros/blob/master/mpl_test_node/maps/levine/levine.png" width="128"> |<img src="https://github.com/sikang/mpl_ros/blob/master/mpl_test_node/maps/skir/skir.png" width="128"> |<img src="https://github.com/sikang/mpl_ros/blob/master/mpl_test_node/maps/office/office.png" width="128">
 
-User can form their own maps using the `mapping_utils`, a launch file example is provided in `./test_node/launch/map_generator` for converting a STL file into voxel map. To create a map, run following commands:
+User can form their own maps using the `mapping_utils`, a launch file example is provided in `./mpl_test_node/launch/map_generator` for converting a STL file into voxel map. To create a map, run following commands:
 ```sh
-$ cd ./test_node/launch/map_generator
+$ cd ./mpl_test_node/launch/map_generator
 $ roslaunch mesh_to_map.launch
 $ rosbag record /voxel_map
 ```
