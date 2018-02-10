@@ -1,3 +1,4 @@
+#### Test
 Simple test using the built-in data can be applied through following commands:
 ```sh
 $ cd ./mpl_test_node/launch/test_primitive_map
@@ -34,7 +35,8 @@ Simple | Levine | Skir | Office
 :----- | :----- | :--- | :-----
 <img src="https://github.com/sikang/mpl_ros/blob/master/mpl_test_node/maps/simple/simple.png" width="128"> |<img src="https://github.com/sikang/mpl_ros/blob/master/mpl_test_node/maps/levine/levine.png" width="128"> |<img src="https://github.com/sikang/mpl_ros/blob/master/mpl_test_node/maps/skir/skir.png" width="128"> |<img src="https://github.com/sikang/mpl_ros/blob/master/mpl_test_node/maps/office/office.png" width="128">
 
-User can form their own maps using the `mapping_utils`, a launch file example is provided in `./mpl_test_node/launch/map_generator` for converting a STL file into voxel map. To create a map, run following commands:
+#### Create Map
+User can create their own maps using the `mapping_utils`, a launch file example is provided in `./mpl_test_node/launch/map_generator` for converting a STL file into voxel map. To create a map, run following commands:
 ```sh
 $ cd ./mpl_test_node/launch/map_generator
 $ roslaunch mesh_to_map.launch
