@@ -13,15 +13,17 @@ $ tree -L 1
 ```
 
 #### 1) Using Catkin:
-```sh
+```bash
 $ mv mpl_ros ~/catkin_ws/src
-$ cd ~/catkin_ws & catkin_make_isolated -DCMAKE_BUILD_TYPE=Release
+$ cd ~/catkin_ws
+$ catkin_make_isolated -DCMAKE_BUILD_TYPE=Release
 ```
 #### 2) Using Catkin Tools (recommended):
-```sh
+```bash
 $ mv mpl_ros ~/catkin_ws/src
+$ cd ~/catkin_ws
 $ catkin config -DCMAKE_BUILD_TYPE=Release
-$ cd ~/catkin_ws & catkin build
+$ catkin build
 ```
 
 
