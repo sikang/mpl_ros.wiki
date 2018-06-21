@@ -11,7 +11,7 @@ In `mpl_ros` package, we add the interface between `motion_primitive_library` an
 Three important ROS messages:
 - `VoxelMap.msg`: voxel grid map
 - `Trajectory.msg`: the polynomial trajectory 
-- `Primitives.msg`: the group of primitives
+- `PrimitiveArray.msg`: the array of unordered primitives
 
 `planning_ros_utils` has four subdirectories including the Rviz plugins for ROS messages in `planning_ros_msgs`.
 The corresponding Rviz plugins will be added automatically to user's current workspace after installation.
